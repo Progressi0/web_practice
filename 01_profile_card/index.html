@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Карточка профиля</title>
+    <!--Подключаемый файл стилей-->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Семантический тег для независимого блока-->
+     <article class="card">
+        <h2 class="card__title">Максим</h2>
+        <p class="card__subtitle">Frontend-разработчик(в процесс)</p>
+
+        <ul class="card__skills">
+            <li>HTML5 - семантическая разметка</li>
+            <li>CSS3 - Flexbox, Grid, адаптация</li>
+            <li>JavaScript - работа с DOM</li>
+        </ul> 
+
+        <!--Кнопка с уникальным id, чтобы найти её через JS-->
+        <button class="card__btn" id="toggle-btn" type="button">
+            Показать контакт
+        </button>
+
+        <!--Скрытый по умолчанию блок с контактами-->
+        <div class="card__contacts hidden" id="contacts-box">
+            <p>Email: xaarice@gmail.com</p>
+            <p>GitHub: github.com/Progressi0/</p>
+        </div>
+    </article>
+
+    <!--Подключаем JS в самом конце, когда все HTML-элементы уже загружены-->
+    <script src="script.js"></script>
+</body>
+</html>
