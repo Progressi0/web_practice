@@ -1,0 +1,16 @@
+/* {
+    box-sizing: border-box;
+  } 
+*/
+.article {
+    width: 600px;
+    margin: 0 auto;
+
+ 
+}
+
+.article__text {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
