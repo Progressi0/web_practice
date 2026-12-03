@@ -1,0 +1,54 @@
+* {
+    box-sizing: border-box; /* Включает padding и border внутрь заданной ширины/высоты элемента */
+  }
+
+.disp_case {
+    display: grid;
+    grid-template-columns: 33% 33% 33%;
+    
+}
+
+.disp_case_card {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    width: 200px;
+    border: 1px solid #e5e7eb;
+    margin: 10px 30px 10px 30px;
+    padding: 10px;
+}
+
+.disp_case_card__title {
+    font-size: 18px;
+    color: rgb(34, 32, 36);
+    text-align: center;
+}
+
+.desc {
+    font-size: 10px;
+    color: dimgray;
+    font-style: italic;
+}
+
+.disp_case__price {
+    font-size: 20px;
+    color: rgb(13, 11, 11);
+    font-weight: 900;
+    text-align: center;
+    margin-top: auto;
+}
+
+.btn {
+    width: 100%;
+    height: 30px;
+    background-color: cornflowerblue;
+    font-size: 12 px;
+    color: cornsilk;
+    border-radius: 12px;
+    border: none;
+    margin-bottom: 10px;
+    cursor: pointer;
+    font-weight: 600;
+    margin-top: auto;
+}
+
