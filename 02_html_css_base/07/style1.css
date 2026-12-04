@@ -1,0 +1,64 @@
+* { 
+    box-sizing: border-box; 
+}
+
+.fdb {
+    width: 250px;
+    background-color: rgb(243, 247, 243);
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    border: 1px solid grey;
+    border-radius: 12px;
+    margin: 10px;
+    padding: 20px;
+}
+
+.fdb__label {
+    
+    font-size: 20px;
+    padding: 6px 0 0 0;
+    margin: 6px 0 0 0;
+    font-weight: 500;
+}
+
+.fdb__input {
+    width: 100%;
+    border: 0.1px solid;
+    padding: 3px;
+}
+
+.fdb__text {
+    width: 100%;
+    border: 0.1px solid;
+    padding: 3px; 
+    resize: vertical; /*Добавление*/
+}
+
+.fdb__btn {
+    width: 60%;
+    margin: 25px 0 0 0;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    color: beige;
+    padding: 8px;
+    align-self: center;  /*margin-left: 20%;*/
+    background-color: rgb(164, 167, 182);
+    align-items: center;
+}
+
+.fdb__input:focus {
+    border: 4px solid darkgoldenrod;
+    outline: none;
+}
+
+.fdb__text:focus {
+    border: 4px solid darkgoldenrod;
+    outline: none;
+}
+
+.fdb__btn:focus {
+    color: white; 
+    background-color: #4575D4;
+}
