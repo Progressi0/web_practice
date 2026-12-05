@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 8. Table of specification</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style1.css">
+</head>
+<body>
+    <table class="table1">
+        <caption class="table1__caption">Table of specification</caption>
+        <thead>
+            <tr>
+                <th scope="col">Бренд</th>
+                <th scope="col">Рейтинг</th>
+                <th scope="col">Цена</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <th scope="row">Makita</th>
+                <td>5/5</td>
+                <td>50 000 &#8376;</td>
+            </tr>
+            <tr>
+                <th scope="row">DeWalt</th>
+                <td>4/5</td>
+                <td>60 000 &#8376;</td>
+            </tr>
+            <tr>
+                <th scope="row">Bosch</th>
+                <td>5/5</td>
+                <td>55 000 &#8376;</td>
+            </tr>
+            <tr>
+                <th scope="row">Alteco</th>
+                <td>3/5</td>
+                <td>25 000 &#8376;</td>
+            </tr>
+        </tbody>
+        <tfoot>
+            <tr>
+                <th scope="row" colspan="2">Средняя цена</th>
+                <td>47 500 &#8376</td>
+            </tr>
+        </tfoot>
+    </table>
+
+    <div class="table-wrap">
+        <table class="table">
+            <caption class="table__caption">Сравнение брендов инструментов</caption>
+
+            <thead class="table__head">
+                <tr class="table__row">
+                    <th scope="col" class="table__th">Бренд</th>
+                    <th scope="col" class="table__th table__th--center">Рейтинг</th>
+                    <th scope="col" class="table__th table__th--right">Цена</th>
+                </tr>
+            </thead>
+
+            <tbody class="table__body">
+                <tr class="table__row">
+                    <th scope="row" class="table__td table__td--brand">Makita</th>
+                    <td class="table__td table__td--center">
+                        <span class="badge badge--high">5 / 5</span>
+                    </td>
+                    <td class="table__td table__td--right">50 000 &#8376;</td>
+                </tr>
+
+                <tr class="table__row">
+                    <th scope="row" class="table__td table__td--brand">DeWalt</th>
+                    <td class="table__td table__td--center">
+                        <span class="badge badge--mid">4 / 5</span>
+                    </td>
+                    <td class="table__td table__td--right">60 000 &#8376;</td>
+                </tr>
+
+                <tr class="table__row">
+                    <th scope="row" class="table__td table__td--brand">Bosch</th>
+                    <td class="table__td table__td--center">
+                        <span class="badge badge--high">5 / 5</span>
+                    </td>
+                    <td class="table__td table__td--right">55 000 &#8376;</td>
+                </tr>
+
+                <tr class="table__row">
+                    <th scope="row" class="table__td table__td--brand">DeWalt</th>
+                    <td class="table__td table__td--center">
+                        <span class="badge badge--low">3 / 5</span>
+                    </td>
+                    <td class="table__td table__td--right">25 000 &#8376;</td>
+                </tr>
+            </tbody>
+
+            <tfoot class="table__foot">
+                <tr class="table__row">
+                    <th scope="row" colspan="2" class="table__td table__td--total">Средняя цена</th>
+                    <th class="table__td table__td--right table__td--total">47 500 &#8376;</th>  
+                </tr>
+            </tfoot>
+        </table>
+    </div>
+</body>
+</html>

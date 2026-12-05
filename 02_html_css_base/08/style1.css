@@ -1,0 +1,29 @@
+.table1 {
+    width: 100%;
+    max-width: 400px;
+    margin: 50px auto;
+    /*padding: 20px;*/
+    border: 1px solid #9ca3af;
+    border-radius: 6px;
+}
+
+td {
+    text-align: center;
+}
+
+.table1__caption {
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 6px;
+}
+
+th, td {
+    border: 1px solid #9ca3af;
+    margin: 0px;
+}
+
+
+
+tr:nth-child(even) {
+    background-color: #d2d5db;
+}
