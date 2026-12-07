@@ -1,0 +1,35 @@
+.window {
+    width: 100%;
+    max-width: 300px;
+}
+.btn-up {
+    position: fixed;
+    display: flex;
+    padding: 0;
+    z-index: 100;
+    align-items: center;
+    justify-content: center;
+    right: 24px;
+    bottom: 24px;
+    font-size: 28px;
+    color: rgb(41, 41, 41);
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    border: 1px solid #30333d;
+    background-color: rgb(130, 193, 255);
+    transition: background-color 0.1s ease, transform 0.2s ease;
+    cursor: pointer;
+}
+
+.btn-up:hover {
+    background-color: dodgerblue;
+}
+
+.btn-up:active {
+    transform: scale(0.98);
+}
+
+p {
+    font-size: 20px;
+}
