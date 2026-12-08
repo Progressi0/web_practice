@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 10. Dark body with white cross</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+   <!-- <section class="cube">
+        <p>
+            Это тестовый текст, который используется в белом квадрате,
+            для заполнения пространства и отображения на экране.
+        </p>
+        <button type="button" class="cube__close" aria-label="Закрыть окно">&times;</button>
+    </section>-->
+
+    <!-- Фоновый контент страницы, который перекрывается модальным окном -->
+  
+    <main class="page">
+        <h1>Основной экран приложения</h1>
+        <p>Этот текст находится на базовом слое страницы и мягко размывается под затемняющей подложкой модального окна.</p>
+    </main>
+
+    <!--
+        Слой 1: Затемняющая подложка (Backdrop / Overlay) на весь экран.
+        role="dialog" и aria-modal="true" сообщают браузеру и скринридерам, что это активное модальное окно.
+    -->
+
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+
+        <!-- Слой 2: Белая карточка диалогового окна -->
+        <section class="modal__dialog">
+            <button type="button" class="modal__close" aria-label="Закрыть окно" title="Закрыть">
+                <svg class="modal__close-icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M18 6L6 18" />
+                    <path d="M6 6l12 12" />
+                </svg>
+            </button>
+
+            <h2 id="modal-title" class="modal__title">Уведомление системы</h2>
+            <p class="modal__text">
+                Это тестовый текст внутри модального окна. Обрати внимание на архитектуру: затемнение вынесено в отдельный фиксированный слой поверх сайта, а кнопка закрытия построена на векторном SVG.
+            </p>
+
+            <div class="modal__actions">
+                <button type="button" class="modal__btn">Понятно</button>
+            </div>
+        </section>
+    </div>
+</body>
+</html>
