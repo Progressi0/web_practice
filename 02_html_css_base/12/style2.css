@@ -1,0 +1,84 @@
+:root {
+    /* Шрифтовые роли */
+    --font-serif: "Lora", Georgia, "Times New Roman", serif;
+    --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+
+    /* Цветовая система (тёплая бумажная палитра Stone) */
+    --bg-page: #fafaf9;
+    --text-primary: #1c1917;
+    --border-subtle: #e7e5e4;
+
+    /* Шаги вертикального ритма */
+    --space-paragraph: 1.25em;
+    --space-section: 2.25em;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: var(--bg-page);
+    color: var(--text-primary);
+
+    font-family: var(--font-sans);
+    font-size: 1.0625rem;
+    line-height: 1.65;
+
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+}
+
+.page {
+    padding: clamp(32px, 6vw, 64px) 20px clamp(48px, 8vw, 96px);
+}
+
+.article {
+    width: 100%;
+    max-width: 65ch;
+    margin: 0 auto;
+}
+
+.article__title {
+    margin: 0 0 1.25em;
+    padding-bottom: 0.6em;
+    border-bottom: 2px solid var(--border-subtle);
+    
+    font-family: var(--font-serif);
+    font-size: clamp(1.85 rem, 1.35rem + 2.2vw, 2.5rem);
+    font-weight: 700;
+    line-height: 1.18;
+    letter-spacing: -0.02em;
+    text-wrap: balance;
+}
+
+.article__subtitle {
+    margin: var(--space-section) 0 0.75em;
+
+    font-family: var(--font-serif);
+    font-size: clamp(1.35em, 1,15em + 0.9vw, 1.65rem);
+    font-weight: 600;
+    line-height: 1.28;
+    letter-spacing: -0.015em;
+    text-wrap: balance;
+}
+
+.article__subtitle:first-child {
+    margin-top: 0;
+}
+
+.article__text {
+    margin: 0 0 var(--space-paragraph);
+    /* Улучшает переносы и равномерность правого края в длинных абзацах */
+    text-wrap: pretty;
+}
+
+.article__text:last-child {
+    margin-bottom: 0;
+    padding-bottom: 1.5em;
+    border-bottom: 2px solid var(--border-subtle);
+}

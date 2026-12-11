@@ -1,0 +1,128 @@
+CSS
+:root {
+    --font-serif: "Lora", Georgia, serif;
+    --font-sans: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+
+    --bg-page: #f7f6f2;         /* Тёплый оттенок неотбелённой бумаги */
+    --text-primary: #18181b;    /* Глубокий графит */
+    --text-muted: #52525b;      /* Вторичный текст и рубрика */
+    --accent: #b45309;          /* Тёплый янтарный акцент */
+    --rule-color: #e4e4e7;      /* Тонкая разделительная линия */
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: var(--bg-page);
+    color: var(--text-primary);
+
+    font-family: var(--font-sans);
+    font-size: 1.0625rem;
+    line-height: 1.65;
+
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+}
+
+.page {
+    padding: clamp(40px, 7vw, 88px) 20px clamp(56px, 9vw, 112px);
+}
+
+.article {
+    width: 100%;
+    max-width: 64ch;
+    margin: 0 auto;
+    counter-reset: section-counter; /* Запускаем автоматический счётчик разделов */
+}
+
+/* Шапка статьи с верхней акцентной планкой */
+.article__header {
+    margin-bottom: 2lh; /* Отступ ровно в 2 строки основного текста */
+    padding-top: 1.25rem;
+    padding-bottom: 1.75rem;
+    border-top: 3px solid var(--text-primary);
+    border-bottom: 1px solid var(--rule-color);
+}
+
+.article__kicker {
+    margin: 0 0 0.75rem;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+    color: var(--accent);
+}
+
+.article__title {
+    margin: 0;
+    font-family: var(--font-serif);
+    font-size: clamp(1.9rem, 1.4rem + 2.3vw, 2.65rem);
+    font-weight: 700;
+    line-height: 1.15;
+    letter-spacing: -0.025em;
+    text-wrap: balance;
+}
+
+/* Секции статьи */
+.article__section + .article__section {
+    margin-top: 2lh; /* Строгий вертикальный ритм между разделами */
+}
+
+.article__subtitle {
+    margin: 0 0 0.75em;
+    font-family: var(--font-serif);
+    font-size: clamp(1.3rem, 1.1rem + 0.9vw, 1.6rem);
+    font-weight: 600;
+    line-height: 1.25;
+    letter-spacing: -0.015em;
+    text-wrap: balance;
+    counter-increment: section-counter;
+}
+
+/* Автоматическая нумерация разделов: 01. / 02. */
+.article__subtitle::before {
+    content: "0" counter(section-counter) ".";
+    margin-right: 0.45em;
+    font-family: var(--font-sans);
+    font-size: 0.75em;
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+    color: var(--accent);
+}
+
+.article__text {
+    margin: 0 0 1lh; /* Каждый абзац отбит ровно на высоту 1 строки */
+    text-wrap: pretty;
+}
+
+.article__text:last-child {
+    margin-bottom: 0;
+}
+
+/* Журнальный маркер окончания статьи */
+.article__footer {
+    margin-top: 2.5lh;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    color: var(--accent);
+}
+
+.article__footer::before,
+.article__footer::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background-color: var(--rule-color);
+}
+
+.article__end-mark {
+    font-size: 0.75rem;
+    line-height: 1;
+}

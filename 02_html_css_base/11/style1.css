@@ -1,0 +1,26 @@
+* { 
+    box-sizing: border-box; 
+}
+
+.article {
+    width: 100%;
+    max-width: 680px;
+    padding: 24px;
+    margin: 30px auto;
+}
+
+h1, h2 {
+    font-family: "Lora", Georgia, serif;
+    line-height: 1.2;
+    letter-spacing: -0.015em;
+}
+
+p {
+    font-family: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+    line-height: 1.65;
+}
+
+.article__lead {
+    font-size: 20px;
+    color: #475569;
+}
