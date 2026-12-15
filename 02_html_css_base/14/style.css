@@ -1,0 +1,120 @@
+:root {
+    --font-serif: "Lora", Georgia, "Times New Roman", serif;
+    --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    --font-mono: ui-monospace, "SF Mono", Menlo, Monaco, Consolas, "Courier New", monospace;
+
+    --bg-page: #f6f5f0;
+    --bg-surface: #ffffff;
+    --bg-code: #eeece6;
+
+    --text-primary: #18181b;
+    --text-secondary: #3f3f46;
+    --text-muted: #71717a;
+
+    --accent: #8c4a27;
+    --border-subtle: #e4e4e7;
+    --border-key: #52525b;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: var(--bg-page);
+    color: var(--text-primary);
+
+    font-family: var(--font-sans);
+    font-size: clamp(1rem, 0.95rem + 0.25vw? 1.125rem);
+    line-height: 1.65;
+
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    hanging-punctuation: first allow-end last;
+}
+
+.page {
+    padding: clamp(32px, 6vw, 88px) clamp(16px, 4vw, 32px);
+}
+
+.article {
+    width: 100%;
+    max-width: 65ch;
+    margin: 0 auto;
+}
+
+.article__title {
+    margin: 0 0 0.75rem;
+
+    font-family: var(--font-serif);
+    font-size: clamp(1.625rem, 1.25rem + 1.5vw, 2.25rem);
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: -0.02em;
+
+    text-wrap: balance;
+}
+
+.article__lead {
+    margin: 0 0 0.75em;
+
+    color: var(--text-secondary);
+    font-size: clamp(1.0625rem, 1rem + 0.3vw, 1.25rem);
+    line-height: 1.5;
+}
+
+.article__text {
+    margin: 0 0 1.15rem;
+}
+
+.article__abbr {
+    text-decoration: underline dotted var(--accent);
+    text-underline-offset: 0.2em;
+    cursor: help;
+}
+
+.article__code {
+    padding: 0.1em 0.35em;
+    border-radius: 4px;
+    background-color: var(--bg-code);
+
+    font-family: var(--font-mono);
+    font-size: 0.875em;
+}
+
+.article__kbd {
+    display: inline-block;
+    padding: 0.05em 0.4em;
+
+    border: 1px solid var(--border-key);
+    border-bottom-width: 2px;
+    border-radius: 4px;
+    background-color: var(--bg-surface);
+
+    color: var(--text-primary);
+    font-family: var(--font-mono);
+    font-size: 0.82em;
+    line-height: 1.35;
+    white-space: nowrap;
+}
+
+.article__sup, .article__footnote-sup {
+    font-size: 0.75em;
+    line-height: 0;
+    vertical-align: super;
+    color: var(--accent);
+}
+
+.article__footer {
+    margin-top: 2rem;
+    padding-top: 0.85rem;
+    border-top: 1px solid var(--border-subtle);
+
+    color: var(--text-muted);
+    font-size: 0.875rem;
+    line-height: 1.5;
+}
+

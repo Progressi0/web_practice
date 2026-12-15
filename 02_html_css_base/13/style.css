@@ -1,0 +1,118 @@
+:root {
+    --font-serif: "Lora", Georgia, serif;
+    --font-sans: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+
+    --bg-page: #f7f6f2;
+    --text-primary: #18181b;
+    --text-secondary: #3f3f46;
+    --text-muted: #71717a;
+    --accent-warm: #8c4a27;
+    --rule-color: #e4e4e7;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: var(--bg-page);
+    color: var(--text-primary);
+
+    font-family: var(--font-sans);
+    font-size: clamp(1rem, 0.95rem + 0.25vw, 1.125rem);
+    line-height: 1.68;
+
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+    hanging-punctuation: first allow-end last;
+}
+
+.page {
+    padding: clamp(40px, 7vw, 96px) clamp(20px, 5vw, 40px) clamp(64px, 10vw, 120px);
+}
+
+.article {
+    width: 100%;
+    max-width: 62ch;
+    margin: 0 auto;
+}
+
+/* --- Шапка статьи --- */
+
+.article__header {
+    padding-bottom: clamp(1.75rem, 3vw, 2.25rem);
+    margin-bottom: clamp(1.75rem, 3vw, 2.25rem);
+    border-bottom: 1px solid var(--rule-color);
+}
+
+.article__kicker {
+    margin: 0 0 0.75rem;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--accent-warm);
+}
+
+.article__title {
+    margin: 0 0 1.35rem;
+    font-family: var(--font-serif);
+    font-size: clamp(2rem, 1.4rem + 2.6vw, 2.85rem);
+    font-weight: 700;
+    line-height: 1.15;
+    letter-spacing: -0.02em;
+    text-wrap: balance;
+}
+
+.article__lead {
+    margin: 0;
+    font-size: clamp(1.0625rem, 1rem + 0.35vw, 1.25rem);
+    line-height: 1.58;
+    color: var(--text-secondary);
+    text-wrap: pretty;
+}
+
+/* Базовый кроссбраузерный вариант буквицы */
+.article__lead::first-letter {
+    float: left;
+    margin: 0.06em 0.16em 0 0;
+    font-family: var(--font-serif);
+    font-size: 3.35em;
+    font-weight: 700;
+    line-height: 0.8;
+    color: var(--accent-warm);
+}
+
+/* Современная журнальная буквица (нативно выравнивает по базовой линии строк) */
+@supports (initial-letter: 3) or (-webkit-initial-letter: 3) {
+    .article__lead::first-letter {
+        float: none;
+        margin: 0 0.18em 0 0;
+        font-size: inherit;
+        line-height: inherit;
+        -webkit-initial-letter: 3;
+        initial-letter: 3;
+    }
+}
+
+.article__lead::first-line {
+    font-weight: 500;
+    font-variant-caps: small-caps;
+    letter-spacing: 0.04em;
+    color: var(--text-primary);
+}
+
+/* --- Основной текст --- */
+
+.article__section + .article__section {
+    margin-top: 1.35em;
+}
+
+.article__text {
+    margin: 0;
+    text-wrap: pretty;
+}

@@ -1,0 +1,113 @@
+:root {
+    --font-serif: "Lora", Georgia, serif;
+    --font-sans: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-mono: ui-monospace, 'SF Mono', Menlo, Monaco, Consolas, 'Courier New', monospace;
+
+    --bg-page: #f7f6f2;
+    --text-primary: #18181b;
+    --text-secondary: #3f3f46;
+    --text-muted: #71717a;
+    --accent-warm: #8c4a27;
+    --rule-color: #e4e4e7;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: var(--bg-page);
+    color: var(--text-primary);
+
+    font-family: var(--font-sans);
+    font-size: clamp(1rem, 0.95rem + 0.25vw, 1.125rem);
+    line-height: 1.68;
+
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+    hanging-punctuation: first allow-end last;
+}
+
+.page {
+    padding: clamp(40px, 7vw, 96px) clamp(20px, 5vw, 40px) clamp(64px, 10vw, 120px);
+}
+
+.article {
+    width: 100%;
+    max-width: 65ch;
+    margin: 0 auto;
+}
+
+.article__title {
+    margin: 0 0 1.1rem;
+
+    font-family: var(--font-serif);
+    font-size: clamp(1.5rem, 1.75 + 0.25 vw, 2rem);
+    letter-spacing: -0.02em;
+
+    text-wrap: balance;
+}
+
+.article__text {
+    font-family: var(--font-sans);
+    font-size: clamp(0.8rem, 1rem + 0.25 vw, 1.5rem);
+    line-height: 1.6;
+}
+
+.article__code {
+    font-family: var(--font-mono);
+
+    background-color: rgb(232, 229, 229);
+
+    border: none;
+    border-radius: 8px;
+    padding: 0 3px;
+}
+
+.article__kbd {
+    border: 1px solid #3f3f46;
+    border-bottom-width: 3px;
+    border-radius: 3px;
+    padding: 2px 4px 2px 4px;
+
+    font-family: var(--font-mono); 
+    font-size: 0.85em; 
+    background-color: #fff;
+
+    white-space: nowrap;
+}
+
+.article__abbr {
+    text-decoration: underline dotted;
+    cursor: help;
+}
+
+.article__sup {
+    line-height: 0; 
+    font-size: 0.75em; 
+    vertical-align: super;
+}
+
+.article__text:last-child {
+    margin-bottom: 0.75rem;
+}
+
+.article__footer {
+    margin-top: 1.75rem;
+    padding-top: 0.75rem;
+    border-top: 1px solid var(--rule-color);
+
+    color: var(--text-muted);
+    font-size: 0.875rem;
+    line-height: 1.5;
+}
+
+.article__footnote-mark {
+    margin-right: 0.25rem;
+    color: var(--accent-warm);
+    font-weight: 600;
+}
