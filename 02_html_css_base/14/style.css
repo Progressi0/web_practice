@@ -28,7 +28,7 @@ body {
     color: var(--text-primary);
 
     font-family: var(--font-sans);
-    font-size: clamp(1rem, 0.95rem + 0.25vw? 1.125rem);
+    font-size: clamp(1rem, 0.95rem + 0.25vw, 1.125rem);
     line-height: 1.65;
 
     -webkit-font-smoothing: antialiased;

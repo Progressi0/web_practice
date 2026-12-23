@@ -1,0 +1,88 @@
+:root {
+    --bg-page: #f6f5f0;
+    --bg-bclq: #f7c9bd;
+    --text-primary: #18181b;
+    --text-secondary: #939393;
+
+    --page-gutter: clamp(16px, 4vw, 32px);
+
+    --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    --font-serif: "Lora", Georgia, "Times New Roman", serif;
+}
+
+*,
+*::after,
+*::before {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    color: var(--text-primary);
+    background-color: var(--bg-page);
+   
+    font-family: var(--font-sans);
+    font-size: clamp(1rem, 0.95rem + 0.25vw, 1.125rem);
+    line-height: 1.4;
+
+    
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    hanging-punctuation: first allow-end last;
+}
+
+.page {
+    padding: clamp(32px, 6vw, 88px) clamp(16px, 4vw, 32px);
+}
+
+.article {
+    width: 100%;
+    max-width: 65ch;
+    margin: 0 auto;
+}
+
+.article__title {
+    margin: 0 0 0.75rem;
+
+    font-family: var(--font-serif);
+    font-size: clamp(1.625rem, 1.25rem + 1.5vw, 2.25rem);
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: -0.02em;
+
+    text-wrap: balance;
+}
+
+.article__blockquote {
+    margin: 1.5rem 0;
+    padding: 0.9rem 1.15rem;
+    background-color: var(--bg-bclq);
+
+    border-left: 4px solid var(--text-primary);
+}
+
+.blc__cite {
+    font-family: var(--font-serif);
+    font-weight: 500;
+}
+
+.article__callout {
+    margin: 1.5rem 0;
+    padding: 0.9rem 1.15rem;
+    color: var(--text-primary);
+    background-color: rgba(223, 140, 140, 0.14); 
+
+    border-left: 2px solid #df8c8c;
+}
+
+.article__pull-quote {
+    margin: 2rem calc(var(--page-gutter, 32px) * -0.5);
+    padding: 1rem 1.25rem;
+
+    font-family: var(--font-serif);
+    font-size: 1.15rem;
+    line-height: 1.45;
+    
+    border-bottom: 1px solid var(--text-primary);
+    border-top: 1px solid var(--text-primary);
+}

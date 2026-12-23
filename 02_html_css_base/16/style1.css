@@ -1,0 +1,58 @@
+:root {
+    --br-color: rgba(106, 106, 106, 0.4); 
+
+    --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    --font-serif: "Lora", Georgia, "Times New Roman", serif;
+}
+
+*,
+*::after,
+*::before{
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: var(--font-sans);
+    font-size: clamp(1rem, 0.95rem + 0.25vw, 1.125rem);
+    line-height: 1.65;
+}
+
+.article {
+    width: 100%;
+    max-width: 65ch;
+    margin: 0 auto;
+}
+
+.article__title {
+    font-family: var(--font-serif);
+    font-size: clamp(1.625rem, 1.25rem + 1.5vw, 2.25rem);
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: -0.02em;
+
+    text-wrap: balance;
+}
+
+.article__text {
+    margin: 0 0 1.25rem;
+    line-height: 1.65;
+}
+
+.figure {
+    width: 100%;
+    margin: 8px;
+    padding: 16px;
+
+    border: 1px solid var(--br-color);
+    border-radius: 12px;
+
+    text-align: center;
+}
+
+.figure__img {
+    object-fit: cover; 
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+}
